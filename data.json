@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_gregorian": "2026-12-31",
-    "updated_display": "الخميس ٣١ ديسمبر ٢٠٢٦",
-    "updated_hijri": "٢٢ رجب ١٤٤٨",
-    "verified_note": "كل إعلان هنا فُتح رابطه وتحقّق منه في ٣١ ديسمبر ٢٠٢٦."
+    "updated_gregorian": "2027-01-01",
+    "updated_display": "الجمعة ١ يناير ٢٠٢٧",
+    "updated_hijri": "٢٣ رجب ١٤٤٨",
+    "verified_note": "الإعلانات التسعة الأصلية فُتحت روابطها وتحقّقت في ٣١ ديسمبر ٢٠٢٦، والأربعة الجديدة في ١ يناير ٢٠٢٧."
   },
   "ads": [
     {
@@ -42,7 +42,8 @@
       "url": "https://www.bayt.com/en/uae/jobs/it-specialist-ai-and-automation-family-office-dmcc-5511320/",
       "source": "bayt.com",
       "status_label": "يُغلق ١٧ يناير ٢٠٢٧",
-      "within_30_days": true
+      "within_30_days": true,
+      "date_note": "نسبي كما في ٣١ ديسمبر ٢٠٢٦"
     },
     {
       "id": "carandx",
@@ -61,7 +62,8 @@
       "url": "https://www.jobleads.com/ae/job/it-crm-ai-automation-specialist--dubai--ea6b451f36c34875aa383b98d26252829",
       "source": "jobleads.com",
       "status_label": "مفتوح",
-      "within_30_days": true
+      "within_30_days": true,
+      "date_note": "نسبي كما في ٣١ ديسمبر ٢٠٢٦"
     },
     {
       "id": "petroraq",
@@ -80,7 +82,8 @@
       "url": "https://basecareer.co/jobs/enterprise-ai-specialist-trainer-developer-jeddah-098debbceb7e43d2bdaf036c06ef7bb6",
       "source": "basecareer.co",
       "status_label": "مفتوح",
-      "within_30_days": true
+      "within_30_days": true,
+      "date_note": "نسبي كما في ٣١ ديسمبر ٢٠٢٦"
     },
     {
       "id": "dossa",
@@ -137,7 +140,8 @@
       "url": "https://www.founditgulf.com/job/specialist-ai-video-agentic-automation-binghatti-hospitality-united-arab-emirates-70228031",
       "source": "founditgulf.com",
       "status_label": "مفتوح",
-      "within_30_days": true
+      "within_30_days": true,
+      "date_note": "نسبي كما في ٣١ ديسمبر ٢٠٢٦"
     },
     {
       "id": "mvl",
@@ -152,11 +156,13 @@
       "date_hijri": "١٥ صفر ١٤٤٨",
       "status": "معلّق — لم يُشغل منذ خمسة أشهر",
       "status_kind": "stale",
-      "status_note": "لم يُشغل منذ خمسة أشهر — خارج نافذة ٣٠ يومًا",
+      "status_note": "أُرشف بعد ٣٠ يومًا — آخر تحقق ٣١ ديسمبر ٢٠٢٦ كان معلّقًا",
       "url": "https://mvl-group.com/careerinfo/122",
       "source": "mvl-group.com",
-      "status_label": "معلّق",
-      "within_30_days": false
+      "status_label": "مغلق",
+      "within_30_days": false,
+      "archived": true,
+      "archived_on": "٢٠٢٧-٠١-٠١"
     },
     {
       "id": "zerosoft",
@@ -176,6 +182,84 @@
       "source": "zerosoft.ae",
       "status_label": "بلا تاريخ",
       "within_30_days": null
+    },
+    {
+      "id": "myalfred",
+      "company": "myalfred",
+      "city": "دبي",
+      "market": "الإمارات",
+      "title": "AI Transformation Specialist",
+      "salary_display": "غير معلن",
+      "salary_note": "لم يُذكر راتب في الإعلان",
+      "salary_known": false,
+      "date_display": "قبل ٤ أيام",
+      "date_hijri": "",
+      "date_note": "نسبي كما في ١ يناير ٢٠٢٧",
+      "status": "مفتوح",
+      "status_label": "مفتوح",
+      "status_kind": "open",
+      "status_note": "لا تاريخ إغلاق معلن",
+      "url": "https://ajab.ai/en/jobs/ai-transformation-specialist-united-arab-emirates-6b2b2535c7e7748b84cb3fe0",
+      "source": "ajab.ai",
+      "within_30_days": true
+    },
+    {
+      "id": "etoile",
+      "company": "Etoile Group",
+      "city": "الإمارات (بلا مدينة معلنة)",
+      "market": "الإمارات",
+      "title": "Intelligent Automation Specialist",
+      "salary_display": "غير معلن",
+      "salary_note": "لم يُذكر راتب في الإعلان",
+      "salary_known": false,
+      "date_display": "قبل أسبوعين",
+      "date_hijri": "",
+      "date_note": "نسبي كما في ١ يناير ٢٠٢٧",
+      "status": "مفتوح",
+      "status_label": "مفتوح",
+      "status_kind": "open",
+      "status_note": "لا تاريخ إغلاق معلن",
+      "url": "https://ajab.ai/en/jobs/intelligent-automation-specialist-united-arab-emirates-6b246ddcbed28f753bcb164d",
+      "source": "ajab.ai",
+      "within_30_days": true
+    },
+    {
+      "id": "norconsult",
+      "company": "Norconsult Telematics",
+      "city": "الرياض",
+      "market": "السعودية",
+      "title": "AI & Automation Expert",
+      "salary_display": "غير معلن",
+      "salary_note": "الإعلان يقول Not Disclosed",
+      "salary_known": false,
+      "date_display": "١ يناير ٢٠٢٧",
+      "date_hijri": "٢٣ رجب ١٤٤٨",
+      "status": "مفتوح",
+      "status_label": "مفتوح",
+      "status_kind": "open",
+      "status_note": "لا تاريخ إغلاق معلن",
+      "url": "https://www.founditgulf.com/job/ai-automation-expert-norconsult-telematics-saudi-arabia-70428541",
+      "source": "founditgulf.com",
+      "within_30_days": true
+    },
+    {
+      "id": "lec",
+      "company": "London Education Centre",
+      "city": "الدوحة",
+      "market": "قطر",
+      "title": "AI Developer / AI Agent Developer",
+      "salary_display": "٥٬٠٠٠ ريال قطري شهريًا",
+      "salary_note": "شهري كما في الإعلان",
+      "salary_known": true,
+      "date_display": "٢٣ ديسمبر ٢٠٢٦",
+      "date_hijri": "١٤ رجب ١٤٤٨",
+      "status": "مفتوح",
+      "status_label": "مفتوح",
+      "status_kind": "open",
+      "status_note": "لا تاريخ إغلاق معلن",
+      "url": "https://www.qarera.com/job/3737380",
+      "source": "qarera.com",
+      "within_30_days": true
     }
   ]
 }
