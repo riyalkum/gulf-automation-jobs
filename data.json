@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_gregorian": "2027-01-01",
-    "updated_display": "الجمعة ١ يناير ٢٠٢٧",
-    "updated_hijri": "٢٣ رجب ١٤٤٨",
-    "verified_note": "الإعلانات التسعة الأصلية فُتحت روابطها وتحقّقت في ٣١ ديسمبر ٢٠٢٦، والأربعة الجديدة في ١ يناير ٢٠٢٧."
+    "updated_gregorian": "2027-01-02",
+    "updated_display": "السبت ٢ يناير ٢٠٢٧",
+    "updated_hijri": "٢٤ رجب ١٤٤٨",
+    "verified_note": "كل إعلان هنا فُتح رابطه وتحقّق منه يوم إضافته؛ آخر إضافة ٢ يناير ٢٠٢٧."
   },
   "ads": [
     {
@@ -258,6 +258,64 @@
       "status_kind": "open",
       "status_note": "لا تاريخ إغلاق معلن",
       "url": "https://www.qarera.com/job/3737380",
+      "source": "qarera.com",
+      "within_30_days": true
+    },
+    {
+      "id": "albacars",
+      "company": "ALBA CARS",
+      "city": "دبي",
+      "market": "الإمارات",
+      "title": "Business Process Automation & AI Architect",
+      "salary_display": "من ٩٬٠٠٠ إلى ١٢٬٠٠٠ درهم شهريًا",
+      "salary_note": "شهري كما في الإعلان",
+      "salary_known": true,
+      "date_display": "١١ ديسمبر ٢٠٢٦",
+      "date_hijri": "٢ رجب ١٤٤٨",
+      "status": "مفتوح",
+      "status_label": "مفتوح",
+      "status_kind": "open",
+      "status_note": "لا تاريخ إغلاق معلن",
+      "url": "https://www.qarera.com/job/3416327",
+      "source": "qarera.com",
+      "within_30_days": true
+    },
+    {
+      "id": "eleinterior",
+      "company": "ELE Interior Design",
+      "city": "الإمارات (بلا مدينة معلنة)",
+      "market": "الإمارات",
+      "title": "Junior IT Specialist AI & Automation",
+      "salary_display": "غير معلن",
+      "salary_note": "لم يُذكر راتب في الإعلان",
+      "salary_known": false,
+      "date_display": "قبل يومين",
+      "date_hijri": "",
+      "date_note": "نسبي كما في ٢ يناير ٢٠٢٧",
+      "status": "مفتوح",
+      "status_label": "مفتوح",
+      "status_kind": "open",
+      "status_note": "لا تاريخ إغلاق معلن",
+      "url": "https://ajab.ai/en/jobs/junior-it-specialist-ai-and-automation-united-arab-emirates-6b2cadaf6fd0ac0548639cf4",
+      "source": "ajab.ai",
+      "within_30_days": true
+    },
+    {
+      "id": "epicmarkets",
+      "company": "Epic Markets",
+      "city": "دبي",
+      "market": "الإمارات",
+      "title": "Software Engineer – AI Automation",
+      "salary_display": "غير معلن",
+      "salary_note": "الإعلان لا يذكر راتبًا؛ رقم Qarera تقديري ولا يُنشر",
+      "salary_known": false,
+      "date_display": "١٠ ديسمبر ٢٠٢٦",
+      "date_hijri": "١ رجب ١٤٤٨",
+      "status": "مفتوح",
+      "status_label": "مفتوح",
+      "status_kind": "open",
+      "status_note": "لا تاريخ إغلاق معلن",
+      "url": "https://www.qarera.com/job/3376578",
       "source": "qarera.com",
       "within_30_days": true
     }
